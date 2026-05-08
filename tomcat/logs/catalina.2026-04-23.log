@@ -1,0 +1,156 @@
+23-Apr-2026 23:38:14.193 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.84
+23-Apr-2026 23:38:14.199 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 7 2023 19:27:40 UTC
+23-Apr-2026 23:38:14.199 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.84.0
+23-Apr-2026 23:38:14.200 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+23-Apr-2026 23:38:14.200 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+23-Apr-2026 23:38:14.200 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+23-Apr-2026 23:38:14.200 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+23-Apr-2026 23:38:14.202 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+23-Apr-2026 23:38:14.202 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+23-Apr-2026 23:38:14.202 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat
+23-Apr-2026 23:38:14.202 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat
+23-Apr-2026 23:38:14.224 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+23-Apr-2026 23:38:14.224 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+23-Apr-2026 23:38:14.224 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+23-Apr-2026 23:38:14.226 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+23-Apr-2026 23:38:14.226 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+23-Apr-2026 23:38:14.226 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\conf\logging.properties
+23-Apr-2026 23:38:14.226 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+23-Apr-2026 23:38:14.226 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+23-Apr-2026 23:38:14.226 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+23-Apr-2026 23:38:14.226 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+23-Apr-2026 23:38:14.226 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat
+23-Apr-2026 23:38:14.227 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat
+23-Apr-2026 23:38:14.227 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\temp
+23-Apr-2026 23:38:14.236 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-25\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\cursor\resources\app\bin;C:\Program Files\GitHub CLI\;C:\Program Files\Git\cmd;C:\Users\navya\AppData\Local\Microsoft\WindowsApps;C:\Users\navya\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\navya\AppData\Roaming\npm;C:\Users\navya\AppData\Local\spicetify;C:\Program Files\Java\jdk-25\bin;C:\Program Files\Java\jdk-25;C:\Users\navya\AppData\Local\Programs\Antigravity\bin;.]
+23-Apr-2026 23:38:14.888 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 23:38:14.938 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1038] milliseconds
+23-Apr-2026 23:38:15.023 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+23-Apr-2026 23:38:15.023 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.84]
+23-Apr-2026 23:38:15.037 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\docs]
+23-Apr-2026 23:38:15.518 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\docs] has finished in [472] ms
+23-Apr-2026 23:38:15.519 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\examples]
+23-Apr-2026 23:38:16.213 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\examples] has finished in [694] ms
+23-Apr-2026 23:38:16.214 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\host-manager]
+23-Apr-2026 23:38:16.299 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\host-manager] has finished in [85] ms
+23-Apr-2026 23:38:16.299 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\manager]
+23-Apr-2026 23:38:16.370 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\manager] has finished in [70] ms
+23-Apr-2026 23:38:16.371 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\ROOT]
+23-Apr-2026 23:38:16.900 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+23-Apr-2026 23:38:16.917 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\ROOT] has finished in [546] ms
+23-Apr-2026 23:38:16.922 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 23:38:16.965 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2021] milliseconds
+23-Apr-2026 23:41:24.373 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+23-Apr-2026 23:41:24.376 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 23:41:24.389 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+23-Apr-2026 23:41:24.455 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [ROOT] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+23-Apr-2026 23:41:24.463 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [ROOT] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/java.lang.Object.wait0(Native Method)
+ java.base/java.lang.Object.wait(Object.java:389)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+ java.base/java.lang.Thread.run(Thread.java:1474)
+23-Apr-2026 23:41:24.551 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 23:41:24.569 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 23:41:28.546 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.84
+23-Apr-2026 23:41:28.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 7 2023 19:27:40 UTC
+23-Apr-2026 23:41:28.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.84.0
+23-Apr-2026 23:41:28.553 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+23-Apr-2026 23:41:28.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+23-Apr-2026 23:41:28.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+23-Apr-2026 23:41:28.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+23-Apr-2026 23:41:28.555 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+23-Apr-2026 23:41:28.555 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+23-Apr-2026 23:41:28.555 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat
+23-Apr-2026 23:41:28.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat
+23-Apr-2026 23:41:28.571 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+23-Apr-2026 23:41:28.571 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+23-Apr-2026 23:41:28.571 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+23-Apr-2026 23:41:28.571 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+23-Apr-2026 23:41:28.571 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+23-Apr-2026 23:41:28.573 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\conf\logging.properties
+23-Apr-2026 23:41:28.573 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+23-Apr-2026 23:41:28.573 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+23-Apr-2026 23:41:28.573 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+23-Apr-2026 23:41:28.573 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+23-Apr-2026 23:41:28.573 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat
+23-Apr-2026 23:41:28.573 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat
+23-Apr-2026 23:41:28.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\temp
+23-Apr-2026 23:41:28.583 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-25\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\cursor\resources\app\bin;C:\Program Files\GitHub CLI\;C:\Program Files\Git\cmd;C:\Users\navya\AppData\Local\Microsoft\WindowsApps;C:\Users\navya\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\navya\AppData\Roaming\npm;C:\Users\navya\AppData\Local\spicetify;C:\Program Files\Java\jdk-25\bin;C:\Program Files\Java\jdk-25;C:\Users\navya\AppData\Local\Programs\Antigravity\bin;.]
+23-Apr-2026 23:41:29.168 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 23:41:29.215 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [933] milliseconds
+23-Apr-2026 23:41:29.280 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+23-Apr-2026 23:41:29.280 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.84]
+23-Apr-2026 23:41:29.291 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\docs]
+23-Apr-2026 23:41:29.731 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\docs] has finished in [431] ms
+23-Apr-2026 23:41:29.732 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\examples]
+23-Apr-2026 23:41:30.378 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\examples] has finished in [645] ms
+23-Apr-2026 23:41:30.378 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\host-manager]
+23-Apr-2026 23:41:30.476 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\host-manager] has finished in [98] ms
+23-Apr-2026 23:41:30.477 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\manager]
+23-Apr-2026 23:41:30.549 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\manager] has finished in [71] ms
+23-Apr-2026 23:41:30.549 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\ROOT]
+23-Apr-2026 23:41:31.072 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+23-Apr-2026 23:41:31.117 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\ROOT] has finished in [568] ms
+23-Apr-2026 23:41:31.123 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 23:41:31.159 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1940] milliseconds
+23-Apr-2026 23:43:35.907 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+23-Apr-2026 23:43:35.910 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 23:43:35.938 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+23-Apr-2026 23:43:35.996 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [ROOT] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+23-Apr-2026 23:43:35.998 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [ROOT] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/java.lang.Object.wait0(Native Method)
+ java.base/java.lang.Object.wait(Object.java:389)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+ java.base/java.lang.Thread.run(Thread.java:1474)
+23-Apr-2026 23:43:36.069 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 23:43:36.089 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 23:43:40.063 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.84
+23-Apr-2026 23:43:40.068 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 7 2023 19:27:40 UTC
+23-Apr-2026 23:43:40.068 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.84.0
+23-Apr-2026 23:43:40.070 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+23-Apr-2026 23:43:40.070 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+23-Apr-2026 23:43:40.070 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+23-Apr-2026 23:43:40.070 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+23-Apr-2026 23:43:40.071 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+23-Apr-2026 23:43:40.071 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+23-Apr-2026 23:43:40.071 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat
+23-Apr-2026 23:43:40.071 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat
+23-Apr-2026 23:43:40.087 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+23-Apr-2026 23:43:40.087 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+23-Apr-2026 23:43:40.087 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+23-Apr-2026 23:43:40.087 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+23-Apr-2026 23:43:40.087 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+23-Apr-2026 23:43:40.087 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\conf\logging.properties
+23-Apr-2026 23:43:40.088 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+23-Apr-2026 23:43:40.088 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+23-Apr-2026 23:43:40.088 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+23-Apr-2026 23:43:40.088 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+23-Apr-2026 23:43:40.088 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat
+23-Apr-2026 23:43:40.090 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat
+23-Apr-2026 23:43:40.090 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\temp
+23-Apr-2026 23:43:40.097 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-25\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\cursor\resources\app\bin;C:\Program Files\GitHub CLI\;C:\Program Files\Git\cmd;C:\Users\navya\AppData\Local\Microsoft\WindowsApps;C:\Users\navya\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\navya\AppData\Roaming\npm;C:\Users\navya\AppData\Local\spicetify;C:\Program Files\Java\jdk-25\bin;C:\Program Files\Java\jdk-25;C:\Users\navya\AppData\Local\Programs\Antigravity\bin;.]
+23-Apr-2026 23:43:40.691 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 23:43:40.740 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [928] milliseconds
+23-Apr-2026 23:43:40.816 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+23-Apr-2026 23:43:40.817 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.84]
+23-Apr-2026 23:43:40.830 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\docs]
+23-Apr-2026 23:43:41.277 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\docs] has finished in [437] ms
+23-Apr-2026 23:43:41.278 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\examples]
+23-Apr-2026 23:43:41.939 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\examples] has finished in [661] ms
+23-Apr-2026 23:43:41.939 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\host-manager]
+23-Apr-2026 23:43:42.017 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\host-manager] has finished in [77] ms
+23-Apr-2026 23:43:42.019 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\manager]
+23-Apr-2026 23:43:42.083 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\manager] has finished in [65] ms
+23-Apr-2026 23:43:42.083 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\ROOT]
+23-Apr-2026 23:43:42.727 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+23-Apr-2026 23:43:42.777 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\navya\OneDrive\Desktop\HotelReservationSystem\tomcat\webapps\ROOT] has finished in [694] ms
+23-Apr-2026 23:43:42.782 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 23:43:42.819 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2073] milliseconds
