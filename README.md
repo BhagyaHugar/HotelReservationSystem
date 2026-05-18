@@ -1,0 +1,1 @@
+A web-based hotel booking system built using Java Servlets, JSP, JDBC, MySQL, and Bootstrap following the MVC architecture. The system allows users to browse hotels in Davanagere, view rooms with images, and book rooms based on hourly pricing. It also includes an admin panel for managing hotels and rooms.
